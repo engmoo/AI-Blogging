@@ -6,6 +6,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Blog Generator</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <style>
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to { 
+                transform: rotate(360deg);
+            }
+        }
+         
+        
+         @-webkit-keyframes rotate {
+            from {
+                -webkit-transform: rotate(0deg);
+            }
+            to { 
+                -webkit-transform: rotate(360deg);
+            }
+        }
+        
+        .load {
+            width: 100px;
+            height: 100px;
+            margin: 110px auto 0;
+            border:solid 10px #8822aa;
+            border-radius: 50%;
+            border-right-color: transparent;
+            border-bottom-color: transparent;
+             -webkit-transition: all 0.5s ease-in;
+            -webkit-animation-name:             rotate; 
+            -webkit-animation-duration:         1.0s; 
+            -webkit-animation-iteration-count:  infinite;
+            -webkit-animation-timing-function: linear;
+                
+                 transition: all 0.5s ease-in;
+            animation-name:             rotate; 
+            animation-duration:         1.0s; 
+            animation-iteration-count:  infinite;
+            animation-timing-function: linear; 
+        }
+    </style>
+
 </head>
 
 <body class="flex flex-col min-h-screen bg-gray-100 font-sans antialised">
@@ -41,8 +83,28 @@
 
                     </h2>
                  </div>
+                 <!-- section for loading  -->
+                  <div style="display: none;" id="loadingSection" class="load">
+
+                  </div>
+                 <!-- Geneterated Blog  Display -->
+                  <section class="mt-10 flex-grow">
+                    <h2 class="test-xl mt-4 font-semibold">
+                       Generated Blog Article  
+                    </h2>
+                    <div id="blogContent" class="mt-2 text-gray-700 space-x-4 ">
+                    </div>
+                  </section>
             </div>
         </div>
+    <!-- Footer -->
+
+    <footer class="bg-blue-600 text-white p-4 text-blacl text-center mt-6">2024 AI Blog Generator. All rights reserved.
+    </footer>
+
+
+<script></script>
+
 
 
 </body>
